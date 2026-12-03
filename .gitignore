@@ -1,0 +1,7 @@
+*.pt
+*.pth
+*.tar.gz
+events.out.tfevents.*
+logs/
+downloads/
+__pycache__/

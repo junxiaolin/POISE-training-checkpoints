@@ -1,0 +1,854 @@
+{
+  "schema_version": 1,
+  "setup": "hexhammer_palmup_fullpose_192k_v1",
+  "source_release": "https://github.com/junxiaolin/Poise/releases/tag/v0.1.0-rc1",
+  "source_commit": "abc09601154bf36fc407582e3e5706fb862a3415",
+  "cutoff_iteration_inclusive": 89800,
+  "selection_interval": 1000,
+  "reference_checkpoint_included": true,
+  "model_0_is_after_first_update": true,
+  "checkpoint_bytes_unchanged": true,
+  "training": {
+    "seed": 42,
+    "iterations": 150000,
+    "envs_per_rank": 24000,
+    "world_size": 8,
+    "physical_gpus": 4,
+    "backend": "gloo",
+    "global_frontier_min": 20000,
+    "smoke_num_envs": 8,
+    "smoke_iterations": 2
+  },
+  "checkpoints": [
+    {
+      "path": "checkpoints/model_0.pt",
+      "iteration": 0,
+      "completed_updates": 1,
+      "global_transitions": 1536000,
+      "bytes": 13040349,
+      "sha256": "920f9fb8b1db292af395fe2fe63f54fcab7c00c08ae5499b45be2936838d2848",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_1000.pt",
+      "iteration": 1000,
+      "completed_updates": 1001,
+      "global_transitions": 1537536000,
+      "bytes": 13042707,
+      "sha256": "2dfb0e1fec2e83a4d7d2b6c47352792d0b9c433ef66b60e0ca372bf84922bdc2",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_2000.pt",
+      "iteration": 2000,
+      "completed_updates": 2001,
+      "global_transitions": 3073536000,
+      "bytes": 13042771,
+      "sha256": "4afd7ba1e818279816ab25e325ee87f1106072f44c18b49a055c8762118e4c3c",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_3000.pt",
+      "iteration": 3000,
+      "completed_updates": 3001,
+      "global_transitions": 4609536000,
+      "bytes": 13042771,
+      "sha256": "92d0b3cfd7d9fd7379562aa7cd29c20900f538156bab3bde56ff06ce4168e56a",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_4000.pt",
+      "iteration": 4000,
+      "completed_updates": 4001,
+      "global_transitions": 6145536000,
+      "bytes": 13042771,
+      "sha256": "34402d8dfef523180c30eb41e7db9b44458da81aa845a078b91a21e989ca5f41",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_5000.pt",
+      "iteration": 5000,
+      "completed_updates": 5001,
+      "global_transitions": 7681536000,
+      "bytes": 13042771,
+      "sha256": "a33a806405863f7592248d71f866bffeca41e9010ca17e7f93e9beb6afd3429a",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_6000.pt",
+      "iteration": 6000,
+      "completed_updates": 6001,
+      "global_transitions": 9217536000,
+      "bytes": 13042771,
+      "sha256": "9890382b7c368f061c11a69f20b0d47109d88e697efa1eba7556084fea5e8de3",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_7000.pt",
+      "iteration": 7000,
+      "completed_updates": 7001,
+      "global_transitions": 10753536000,
+      "bytes": 13042771,
+      "sha256": "57c270fdb8855b077115bb828c3c0a09f610252a72fc2a1fd5e56e6cb4af66ac",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_8000.pt",
+      "iteration": 8000,
+      "completed_updates": 8001,
+      "global_transitions": 12289536000,
+      "bytes": 13042771,
+      "sha256": "5c04f4113bbf53551d007eb7231d72cb52b324af03b9e1595225a064f65bee78",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_9000.pt",
+      "iteration": 9000,
+      "completed_updates": 9001,
+      "global_transitions": 13825536000,
+      "bytes": 13042771,
+      "sha256": "122024dfb2f86197f04428d43273bac1cb13c2a631e13af78d5854b1159f4968",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_10000.pt",
+      "iteration": 10000,
+      "completed_updates": 10001,
+      "global_transitions": 15361536000,
+      "bytes": 13043557,
+      "sha256": "fe3501fb0a9ce65193912e12f9f79d76c80221af059513c8d02f9a2c9e786446",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_11000.pt",
+      "iteration": 11000,
+      "completed_updates": 11001,
+      "global_transitions": 16897536000,
+      "bytes": 13043557,
+      "sha256": "79a25f525f2da740586bd1f9cd217a666c2d3dcce68bea3b86d880b3c457512a",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_12000.pt",
+      "iteration": 12000,
+      "completed_updates": 12001,
+      "global_transitions": 18433536000,
+      "bytes": 13043621,
+      "sha256": "aa32843a20e7d499f25cb602d05c151539b650dd1e1defe58be81c3d4dd99413",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_13000.pt",
+      "iteration": 13000,
+      "completed_updates": 13001,
+      "global_transitions": 19969536000,
+      "bytes": 13043621,
+      "sha256": "508259e5114e82a340d1d467cf0d2162b5ce2d32563be9605cf0f441a1161abe",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_14000.pt",
+      "iteration": 14000,
+      "completed_updates": 14001,
+      "global_transitions": 21505536000,
+      "bytes": 13043621,
+      "sha256": "35c13b3615dc711895a0864c6b788e3ce32597501235bb810d3082bb056db2eb",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_15000.pt",
+      "iteration": 15000,
+      "completed_updates": 15001,
+      "global_transitions": 23041536000,
+      "bytes": 13043621,
+      "sha256": "fd3e91343509c79cbf3c070dfba8c9277c44c1cb97896791637d423fbd3f6f50",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_16000.pt",
+      "iteration": 16000,
+      "completed_updates": 16001,
+      "global_transitions": 24577536000,
+      "bytes": 13043621,
+      "sha256": "a8b956058345479cd770028a55c1db725f97f6ca468a009c744444a780310357",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_17000.pt",
+      "iteration": 17000,
+      "completed_updates": 17001,
+      "global_transitions": 26113536000,
+      "bytes": 13043621,
+      "sha256": "87488a6d566b6cb804b0318d61c3f2e654ad5423df56d708c796e7bf09fdb6b9",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_18000.pt",
+      "iteration": 18000,
+      "completed_updates": 18001,
+      "global_transitions": 27649536000,
+      "bytes": 13043621,
+      "sha256": "15149c374fee49900e7699d55c6913c2ecac08eb1a6c2bbb6d6aa39d6fcf9553",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_19000.pt",
+      "iteration": 19000,
+      "completed_updates": 19001,
+      "global_transitions": 29185536000,
+      "bytes": 13043621,
+      "sha256": "7da17248072c41835bfc508e38d4784be5d5e9ab6e4ee0e5bbb28fb476c10fbc",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_20000.pt",
+      "iteration": 20000,
+      "completed_updates": 20001,
+      "global_transitions": 30721536000,
+      "bytes": 13043621,
+      "sha256": "18c5cbe01402cb31b2d384b179d82b53ca75ef975e56c9e06ddc21c10bcd9865",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_21000.pt",
+      "iteration": 21000,
+      "completed_updates": 21001,
+      "global_transitions": 32257536000,
+      "bytes": 13043621,
+      "sha256": "0d150a82ffef97f454c948048eb3cfa61c35f3fbccd77d5ed5ea4d906162474f",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_22000.pt",
+      "iteration": 22000,
+      "completed_updates": 22001,
+      "global_transitions": 33793536000,
+      "bytes": 13043621,
+      "sha256": "c475ba1104489fd4bb496c42c132fbdb86b7143d9056c915873013bf0203db39",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_23000.pt",
+      "iteration": 23000,
+      "completed_updates": 23001,
+      "global_transitions": 35329536000,
+      "bytes": 13043621,
+      "sha256": "629f5529c00af6a54129801190382791db63e31b85e23ec21630eeee6aa69ec1",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_24000.pt",
+      "iteration": 24000,
+      "completed_updates": 24001,
+      "global_transitions": 36865536000,
+      "bytes": 13043621,
+      "sha256": "e85cab2cef7d63f1c5f23e5bafcb9345c3cb0bf92b70a09cb869160272aa37db",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_25000.pt",
+      "iteration": 25000,
+      "completed_updates": 25001,
+      "global_transitions": 38401536000,
+      "bytes": 13043621,
+      "sha256": "99ece2924a04d3c6784d8b2e334cba9ea008bf32756a9df6c12f1508563c1f65",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_26000.pt",
+      "iteration": 26000,
+      "completed_updates": 26001,
+      "global_transitions": 39937536000,
+      "bytes": 13043621,
+      "sha256": "f1650bacc726ebf781b881cd5c00a5590d71460936ea18c11430b55e7a804cb5",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_27000.pt",
+      "iteration": 27000,
+      "completed_updates": 27001,
+      "global_transitions": 41473536000,
+      "bytes": 13043621,
+      "sha256": "38708106cfbaa33dc9ce6b05dc7ac57eeaa61a27322a0e0ad0190e0832993722",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_28000.pt",
+      "iteration": 28000,
+      "completed_updates": 28001,
+      "global_transitions": 43009536000,
+      "bytes": 13043621,
+      "sha256": "4b0eb5d47293e81484f87eb30c52824b91b10f6cb5f33be26c40f51d3bfda060",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_29000.pt",
+      "iteration": 29000,
+      "completed_updates": 29001,
+      "global_transitions": 44545536000,
+      "bytes": 13043621,
+      "sha256": "15c055e7b6fc818f23f9fe87aa5767d8dc39425101f98cb3eed20bd881d5e10c",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_30000.pt",
+      "iteration": 30000,
+      "completed_updates": 30001,
+      "global_transitions": 46081536000,
+      "bytes": 13043621,
+      "sha256": "527af8937b9404633448fe90c805a958deeaef33edc3751e3fcb2e17a87c992e",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_31000.pt",
+      "iteration": 31000,
+      "completed_updates": 31001,
+      "global_transitions": 47617536000,
+      "bytes": 13043621,
+      "sha256": "704ba973e4d10db2260d3159fa8fb3fd7c0671bf4ee34ccb3f799ba9dff3006a",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_32000.pt",
+      "iteration": 32000,
+      "completed_updates": 32001,
+      "global_transitions": 49153536000,
+      "bytes": 13043621,
+      "sha256": "5dc019abf86da02ba7e9c8059393147f18c5db40e3f283bb2114796dc9918815",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_33000.pt",
+      "iteration": 33000,
+      "completed_updates": 33001,
+      "global_transitions": 50689536000,
+      "bytes": 13043621,
+      "sha256": "d58fdc6177de5a894ec5d9ac44e284d975f13c9ae13bdbd9817e66f711b6ae07",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_34000.pt",
+      "iteration": 34000,
+      "completed_updates": 34001,
+      "global_transitions": 52225536000,
+      "bytes": 13043621,
+      "sha256": "0a0a7f9fd6edf40995cae875068e5bb700b0ff6ed4a7752c0f06c34a4c4f6d52",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_35000.pt",
+      "iteration": 35000,
+      "completed_updates": 35001,
+      "global_transitions": 53761536000,
+      "bytes": 13043621,
+      "sha256": "6c2eebb14a6310668aa666840b3aad7455c7de6cb1bce1f1c5d6f257632bade6",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_36000.pt",
+      "iteration": 36000,
+      "completed_updates": 36001,
+      "global_transitions": 55297536000,
+      "bytes": 13043621,
+      "sha256": "43326c7eb80b27aa9be97b970f4924e0142a8438f8571643b5f25d2db969f0e1",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_37000.pt",
+      "iteration": 37000,
+      "completed_updates": 37001,
+      "global_transitions": 56833536000,
+      "bytes": 13043621,
+      "sha256": "a7d187c950724f4d3c6da83a3bcb2a11d150eaccf00cd763d987f6d2664e6be1",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_38000.pt",
+      "iteration": 38000,
+      "completed_updates": 38001,
+      "global_transitions": 58369536000,
+      "bytes": 13043621,
+      "sha256": "bc4f468515ae33a3f829e5dc50eb0966dc7c08237a242d9aa3f410a208c87e13",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_39000.pt",
+      "iteration": 39000,
+      "completed_updates": 39001,
+      "global_transitions": 59905536000,
+      "bytes": 13043621,
+      "sha256": "73e7d428b12a60548c99aeed12a812103b1f9113710d1b0b5cf30e06f66a1edd",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_40000.pt",
+      "iteration": 40000,
+      "completed_updates": 40001,
+      "global_transitions": 61441536000,
+      "bytes": 13043621,
+      "sha256": "a44e2d50334a9bc0c192dce18ca0d6027283503e03bfdcebdb223d03d55c21f2",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_41000.pt",
+      "iteration": 41000,
+      "completed_updates": 41001,
+      "global_transitions": 62977536000,
+      "bytes": 13043621,
+      "sha256": "8b20d754c54789f8e05a57553a9c432fac67d5f7780934ba85b709437376ecbc",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_42000.pt",
+      "iteration": 42000,
+      "completed_updates": 42001,
+      "global_transitions": 64513536000,
+      "bytes": 13043621,
+      "sha256": "545c7cb7a12879a199fa16f1faf34ad8a195238c478884f71033aed5ca2e97b4",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_43000.pt",
+      "iteration": 43000,
+      "completed_updates": 43001,
+      "global_transitions": 66049536000,
+      "bytes": 13043621,
+      "sha256": "ff58902c7a2143895e456ad9605e3db9d21068604fbf896d9ce420b68c6262c9",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_44000.pt",
+      "iteration": 44000,
+      "completed_updates": 44001,
+      "global_transitions": 67585536000,
+      "bytes": 13043621,
+      "sha256": "8b18e72d750e551943a30fb728e775a72a924f9d3f3cb29fe8397107b6e5fc47",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_45000.pt",
+      "iteration": 45000,
+      "completed_updates": 45001,
+      "global_transitions": 69121536000,
+      "bytes": 13043621,
+      "sha256": "996e1d10a584adb13c49b32c670cee5d9c4b576c9173bc38df969ab75e96e3c7",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_46000.pt",
+      "iteration": 46000,
+      "completed_updates": 46001,
+      "global_transitions": 70657536000,
+      "bytes": 13043621,
+      "sha256": "b65413ee42209aee9686abd086de4b0f9e5a035552eec60433ed3c7684835ea3",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_47000.pt",
+      "iteration": 47000,
+      "completed_updates": 47001,
+      "global_transitions": 72193536000,
+      "bytes": 13043621,
+      "sha256": "9ac77b6515194083c61ff40210ba3f61749a5412cc14152f069e726819cdef4e",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_48000.pt",
+      "iteration": 48000,
+      "completed_updates": 48001,
+      "global_transitions": 73729536000,
+      "bytes": 13043621,
+      "sha256": "fe39c17f0dd3ff1f4e1b91ff3b9bf06fa50b9eb73cd5a2db5f7c65c6727c6400",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_49000.pt",
+      "iteration": 49000,
+      "completed_updates": 49001,
+      "global_transitions": 75265536000,
+      "bytes": 13043621,
+      "sha256": "cd054143d89441ae08270af504282b06b6b0c6f0869ef3c1c03b5d3ced65e181",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_50000.pt",
+      "iteration": 50000,
+      "completed_updates": 50001,
+      "global_transitions": 76801536000,
+      "bytes": 13043621,
+      "sha256": "904d65f1a2fc079fc69a644f1993e0425c2e4bd2815f2fc77df8df4a069ba428",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_51000.pt",
+      "iteration": 51000,
+      "completed_updates": 51001,
+      "global_transitions": 78337536000,
+      "bytes": 13043621,
+      "sha256": "d079cf1c4450fb30fc1404eca80f28ff3714a01cf2dfc1eb1cfe078ed5445acb",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_52000.pt",
+      "iteration": 52000,
+      "completed_updates": 52001,
+      "global_transitions": 79873536000,
+      "bytes": 13043621,
+      "sha256": "fdbfb97872db60644e3692363a3064f342aed1bc7bcf7965c4218df41941752e",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_53000.pt",
+      "iteration": 53000,
+      "completed_updates": 53001,
+      "global_transitions": 81409536000,
+      "bytes": 13043621,
+      "sha256": "876d04cf4b72367f2fe883c82e42889ea272e60312eededbe25b27e8e2270540",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_54000.pt",
+      "iteration": 54000,
+      "completed_updates": 54001,
+      "global_transitions": 82945536000,
+      "bytes": 13043621,
+      "sha256": "3c304cf950e70b39c6cf4abdf338ce2f22d2fb34e8cca969b44ee5346a1ff233",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_55000.pt",
+      "iteration": 55000,
+      "completed_updates": 55001,
+      "global_transitions": 84481536000,
+      "bytes": 13043621,
+      "sha256": "39c2565f21c7c14f601205fc9932032fb831b6cbac745ff95cf58a95cc1f4c43",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_56000.pt",
+      "iteration": 56000,
+      "completed_updates": 56001,
+      "global_transitions": 86017536000,
+      "bytes": 13043621,
+      "sha256": "cf7e3aaa0f9dcddb58186420a0dda4bcf4014c2b91b8fe60ac14e7b8997bdcb8",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_57000.pt",
+      "iteration": 57000,
+      "completed_updates": 57001,
+      "global_transitions": 87553536000,
+      "bytes": 13043621,
+      "sha256": "871898f265ac2fabc7c6fa7ab61ce99b1b3fd150aea270f67b5d1a79ab146438",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_58000.pt",
+      "iteration": 58000,
+      "completed_updates": 58001,
+      "global_transitions": 89089536000,
+      "bytes": 13043621,
+      "sha256": "6e2258cdb07ffbe62fa348900cbb891f68444f478da08ce8594862ba982d65e0",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_59000.pt",
+      "iteration": 59000,
+      "completed_updates": 59001,
+      "global_transitions": 90625536000,
+      "bytes": 13043621,
+      "sha256": "0860d2ed34afba835bc5330d52624f59511aeb8370840b94724046ff1e116c25",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_60000.pt",
+      "iteration": 60000,
+      "completed_updates": 60001,
+      "global_transitions": 92161536000,
+      "bytes": 13043621,
+      "sha256": "ccf9e10ad5af328ac9d69e4d09883e8dc3b76ad03820944dad9a82414aba0561",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_61000.pt",
+      "iteration": 61000,
+      "completed_updates": 61001,
+      "global_transitions": 93697536000,
+      "bytes": 13043621,
+      "sha256": "e88a0c22f9abe399757f74897b0157ee4ce2b62fdedcb979d23a4b055807efb1",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_62000.pt",
+      "iteration": 62000,
+      "completed_updates": 62001,
+      "global_transitions": 95233536000,
+      "bytes": 13043621,
+      "sha256": "f0ccbbcc493ff7e8a637017e86c7c6507cea7eccaf018c842309862bb04ec78a",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_63000.pt",
+      "iteration": 63000,
+      "completed_updates": 63001,
+      "global_transitions": 96769536000,
+      "bytes": 13043621,
+      "sha256": "bc7524d8e5478d25276a6d8aad2df3210d16dd0882fdbd6e782e47a6e348c55b",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_64000.pt",
+      "iteration": 64000,
+      "completed_updates": 64001,
+      "global_transitions": 98305536000,
+      "bytes": 13043621,
+      "sha256": "f0e66af80ad44738ab09c073cf6768c87c4f6ceda7c4f3821e4c45faa0eca8ff",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_65000.pt",
+      "iteration": 65000,
+      "completed_updates": 65001,
+      "global_transitions": 99841536000,
+      "bytes": 13043621,
+      "sha256": "e1d9ed5c4056aaa0e88d49f6e98999d63620f25b9e10a88531242b3f923e0c12",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_66000.pt",
+      "iteration": 66000,
+      "completed_updates": 66001,
+      "global_transitions": 101377536000,
+      "bytes": 13043621,
+      "sha256": "3ebdb4a36e5939169ab36022fad3d525c50a910191c34ee9647062232aa66228",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_67000.pt",
+      "iteration": 67000,
+      "completed_updates": 67001,
+      "global_transitions": 102913536000,
+      "bytes": 13043621,
+      "sha256": "ab49a201c5ac4f6ed57f56d669e326d8c1c3ac7f7b12acf70c58548609ccb758",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_68000.pt",
+      "iteration": 68000,
+      "completed_updates": 68001,
+      "global_transitions": 104449536000,
+      "bytes": 13043621,
+      "sha256": "a9286dd1ac83a78a20d734a94754654ec55913243c81219174952881c68a36ef",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_69000.pt",
+      "iteration": 69000,
+      "completed_updates": 69001,
+      "global_transitions": 105985536000,
+      "bytes": 13043621,
+      "sha256": "dc3639cac0a7ce087d42761e648f51a6d7db5cb218bc110daf157f071766a731",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_70000.pt",
+      "iteration": 70000,
+      "completed_updates": 70001,
+      "global_transitions": 107521536000,
+      "bytes": 13043621,
+      "sha256": "53c6fb6a008e810c33695087eb5773cafb09e8bc77ab4288711bcd164e2a8c9a",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_71000.pt",
+      "iteration": 71000,
+      "completed_updates": 71001,
+      "global_transitions": 109057536000,
+      "bytes": 13043621,
+      "sha256": "05725230e1c012f08a82e1852e7d26cfc1d2e424e465173e4558ce57526aecf4",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_72000.pt",
+      "iteration": 72000,
+      "completed_updates": 72001,
+      "global_transitions": 110593536000,
+      "bytes": 13043621,
+      "sha256": "3fc47489b294fd3645023962c967911a1073d6047d2214df58f40e3ed45bd4d9",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_73000.pt",
+      "iteration": 73000,
+      "completed_updates": 73001,
+      "global_transitions": 112129536000,
+      "bytes": 13043621,
+      "sha256": "4eb38e5cdb26fa0c6bc4c8e957c4c3fcf1fa9d611594461c591bcbf77c8d7a58",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_74000.pt",
+      "iteration": 74000,
+      "completed_updates": 74001,
+      "global_transitions": 113665536000,
+      "bytes": 13043621,
+      "sha256": "cd9c16030cbbda4806c197a9c54796401203009f5a3c0114c32e70a2f3d26181",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_75000.pt",
+      "iteration": 75000,
+      "completed_updates": 75001,
+      "global_transitions": 115201536000,
+      "bytes": 13043621,
+      "sha256": "5ef03b7552b2b6fdb88280f501a3431fa2d3e735cc13683b791679b788bd6141",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_76000.pt",
+      "iteration": 76000,
+      "completed_updates": 76001,
+      "global_transitions": 116737536000,
+      "bytes": 13043621,
+      "sha256": "e4a76b6e84d2d68bc5d123d38c42b5d5f171621882193783dc984de6b08ff3ca",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_77000.pt",
+      "iteration": 77000,
+      "completed_updates": 77001,
+      "global_transitions": 118273536000,
+      "bytes": 13043621,
+      "sha256": "a9fee6828f66e079dcbb1fb2d976b8e0d8978c4edb9ba03cbaf86f1b640b99b9",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_78000.pt",
+      "iteration": 78000,
+      "completed_updates": 78001,
+      "global_transitions": 119809536000,
+      "bytes": 13043621,
+      "sha256": "c9aa628a408c57164d6a3c16c0d041076210fdfedbab9d9227f077bb914a0c6c",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_79000.pt",
+      "iteration": 79000,
+      "completed_updates": 79001,
+      "global_transitions": 121345536000,
+      "bytes": 13043621,
+      "sha256": "3bf533024652572f2a25bf558aac690374609c6d53c1e2f4c95621eca5883ed9",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_80000.pt",
+      "iteration": 80000,
+      "completed_updates": 80001,
+      "global_transitions": 122881536000,
+      "bytes": 13043621,
+      "sha256": "145030bc877434eca8c8e07b8586dd9dad15f61ff65139e1115736f2c5d99753",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_81000.pt",
+      "iteration": 81000,
+      "completed_updates": 81001,
+      "global_transitions": 124417536000,
+      "bytes": 13043621,
+      "sha256": "c9476d1cb57c3d0698d051e1165c18fe365dffdf3a20f4e252f087f73cc3e345",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_82000.pt",
+      "iteration": 82000,
+      "completed_updates": 82001,
+      "global_transitions": 125953536000,
+      "bytes": 13043621,
+      "sha256": "335efc3954ce5a0aee0caa54aa2d1cd9204a60da846de5c7e7120ffbc5c802f4",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_83000.pt",
+      "iteration": 83000,
+      "completed_updates": 83001,
+      "global_transitions": 127489536000,
+      "bytes": 13043621,
+      "sha256": "aa5c34ba72c29ee8ebe08b34f516829a6e84e891d110c13d223301857a01a4a9",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_84000.pt",
+      "iteration": 84000,
+      "completed_updates": 84001,
+      "global_transitions": 129025536000,
+      "bytes": 13043621,
+      "sha256": "72306eb2fd03c0ad5b9708cacbe3dcf6f6b2dfcba300be62d1944208b43463ec",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_85000.pt",
+      "iteration": 85000,
+      "completed_updates": 85001,
+      "global_transitions": 130561536000,
+      "bytes": 13043621,
+      "sha256": "1111d63875b28be344c04a7b4e2531f88d064a917ad9a1e35215a1bfe15cfb4b",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_86000.pt",
+      "iteration": 86000,
+      "completed_updates": 86001,
+      "global_transitions": 132097536000,
+      "bytes": 13043621,
+      "sha256": "6f784222a1a8b92e6058c4a352fed6d0a8f58270ed940fcaf12a37929b81140e",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_87000.pt",
+      "iteration": 87000,
+      "completed_updates": 87001,
+      "global_transitions": 133633536000,
+      "bytes": 13043621,
+      "sha256": "a53e0d018e33df838eff29bebbf5a5419e96a21a236f7f52ef66fb074b151cc8",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_88000.pt",
+      "iteration": 88000,
+      "completed_updates": 88001,
+      "global_transitions": 135169536000,
+      "bytes": 13043621,
+      "sha256": "46d7ef418c15ad3ae75a1e54de0a924abc8d43cf84d0e7770b7a90ff7c218257",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_89000.pt",
+      "iteration": 89000,
+      "completed_updates": 89001,
+      "global_transitions": 136705536000,
+      "bytes": 13043621,
+      "sha256": "be6e0174cba6a7a77a69e6505a9b8da2624fb787d77f848e4ff0889f8275c83f",
+      "is_release_reference": false
+    },
+    {
+      "path": "checkpoints/model_89800.pt",
+      "iteration": 89800,
+      "completed_updates": 89801,
+      "global_transitions": 137934336000,
+      "bytes": 13043621,
+      "sha256": "5c6e3674b055574c8a75e5ac800d3534b29fa39ac3d9dbb7a5640dbb7e7180c2",
+      "is_release_reference": true
+    }
+  ],
+  "tensorboard": {
+    "file": "tensorboard/events.out.tfevents.release_cutoff",
+    "sha256": "3fb0b88d2965c9a2a585e231dac819dad3668a10f9c7846fb057a196662a2d3e",
+    "bytes": 146643069,
+    "scalar_tags": 11,
+    "first_iteration": 0,
+    "last_iteration": 89800,
+    "every_tag_contiguous": true,
+    "values_and_original_wall_times_preserved": true,
+    "scope": "Selected training scalars from the existing compact dashboard; not the full raw training log and not independent evaluation scores."
+  }
+}
